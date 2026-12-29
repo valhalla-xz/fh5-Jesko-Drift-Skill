@@ -15,7 +15,11 @@ Read [SKILL.md](SKILL.md) for the complete guide.
 
 ## Gameplay demonstration
 
-Watch the [compressed Jesko drift gameplay recording](example/jesko-drift-under25mb.mov) (approximately 21.4 MB).
+### Watch the Jesko drift demonstration
+
+**[▶ Watch / download the full 3:44 Jesko drift video (MOV, 21.4 MB)](example/jesko-drift-under25mb.mov)**
+
+> GitHub may not display an embedded player for videos stored as repository files. Use the link above to open or download the recording. This is a direct file link, not an inline video embed.
 
 This skill is a written driving guide, not an automated FH5 driving agent. All driving described is in-game only. Not affiliated with Playground Games, Microsoft, Koenigsegg or Forza.
 
