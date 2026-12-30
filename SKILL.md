@@ -45,7 +45,7 @@ These are approximate player observations, **not** fixed shift points or validat
 
 ## Demonstration
 
-A full gameplay recording has been compressed as `jesko-drift.mp4` and can be added to `examples/`.
+A gameplay demonstration is available at https://forza-horizon.uk/jesko-drift.html
 
 ## Scope
 
